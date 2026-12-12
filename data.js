@@ -1,5 +1,5 @@
 const FRIENDSHIP = {
- music: 'music/nhu-ngay-hom-qua.m4a', song: 'Như ngày hôm qua – Sơn Tùng M-TP', diaryUrl: 'diaryUrl: 'https://script.google.com/macros/s/AKfycbx0mafhuqIXkQPQAzNYZbRszwJkdwHd0mk33udEz2PIYG6tiR1cvv4hBeUt5hPtii860g/exec', // Dán URL Web App /exec tại đây
+ music: 'music/nhu-ngay-hom-qua.m4a', song: 'Như ngày hôm qua – Sơn Tùng M-TP', diaryUrl: '', // Dán URL Web App /exec tại đây
  sheetUrl: 'https://docs.google.com/spreadsheets/d/1wmAvWpbB12hUqsILFp7Rb9Pf7xXYXwDn1YRwsuIh5Y0/edit',
  lockets: [['images/2.webp','Tết 2025'],['images/IMG_6401.JPG','Lần đầu có ảnh photobooth cùng nhau']],
  photos: [
